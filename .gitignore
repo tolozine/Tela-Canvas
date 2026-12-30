@@ -1,0 +1,25 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+*.zip
+*.tar.gz
+
+# Private business rules & reference assets (NOT open-sourced)
+rules/
+
+# Local runtime data: API keys, model endpoints, projects, uploads, generated media
+data/
+
+# Environment & local secrets
+.env
+.env.*
+*.pem
+*.key
+
+# macOS / Windows / IDE noise
+.DS_Store
+._*
+Thumbs.db
+.vscode/
+.idea/
+*.log
