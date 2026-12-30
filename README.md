@@ -4,6 +4,33 @@
 
 > 本仓库仅开源通用框架代码，**不包含任何私有业务规则、参考资产、模型接入地址或 API Key**。
 
+## 界面预览
+
+### 无限画布 · 节点式编排与画布助手
+支持自由连接文本设定、参考素材、生图卡片与视频生成卡片，单卡独立运行、一键流程整理（`L`）与右侧画布助手协同创作：
+
+![无限画布与节点式工作流](docs/screenshots/01-infinite-canvas.png)
+
+### 六阶段广告工作台全流程
+
+#### 1. 广告策划（策划案导入 / 限制边界 / 助手拆分）
+![阶段 1：广告策划](docs/screenshots/02-ad-stage1-brief.png)
+
+#### 2. 分镜（时间轴排时 / 拆分合并）
+![阶段 2：分镜](docs/screenshots/03-ad-stage2-storyboard.png)
+
+#### 3. 分镜提示词 & AI 修改助手（支持自由切换对话模型）
+![阶段 3：分镜提示词与 AI 修改助手](docs/screenshots/04-ad-stage3-prompts-assistant.png)
+
+#### 4. 母版锁定（角色 / 产品 / 环境 / 风格四母版一致性约束）
+![阶段 4：母版锁定](docs/screenshots/05-ad-stage4-masters.png)
+
+#### 5. 图片生成（锁定母版自动继承 / 候选对比 / 独立视觉审核）
+![阶段 5：图片生成](docs/screenshots/06-ad-stage5-images.png)
+
+#### 6. 视频生成（多镜头分镜图 + 音视频参考，支持 HappyWan 最长 45 秒）
+![阶段 6：视频生成](docs/screenshots/07-ad-stage6-video.png)
+
 ## 核心能力
 
 - **无限画布与节点编排**
