@@ -1,0 +1,27 @@
+{
+  "name": "My Brand Rule Pack (Example)",
+  "intro": "策划、分镜、提示词、改图、视频规划与审核请严格遵守以下品牌与产品规范：",
+  "visualRefsDir": "visual_references",
+  "scriptsDir": "scripts",
+  "toolsDir": "tools",
+  "manifestPath": "visual_references/manifest.json",
+  "validatorScript": "",
+  "videoQcScript": "",
+  "contextDocs": [
+    { "title": "产品生图规范", "path": "visual_references/IMAGE_RULES.md", "maxChars": 3200 }
+  ],
+  "reviewDocs": [
+    { "title": "画面验收清单", "path": "visual_references/REVIEW_CHECKLIST.md", "maxChars": 2500 }
+  ],
+  "reviewIntro": "你是严格只读的独立视觉审核官，请对照以下生图规范与验收清单审核实际生成的图片。",
+  "metaWorkflowPhrases": [],
+  "requiredStructureGroups": [],
+  "requiredStructureError": "",
+  "actingDisallowedTerms": [],
+  "actingBlockedFilePattern": "",
+  "masterDefaultRefIds": {
+    "MASTER_PRODUCT": [],
+    "MASTER_ROOM_TV": [],
+    "MASTER_STYLE": []
+  }
+}
